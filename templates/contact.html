@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style>
+        form{
+        width: auto;
+        height: auto;
+        border: 2px solid black;
+        border-radius: 10px;
+    
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        background-color:rgba(128, 128, 128, 0.602);
+
+    }
+    body{
+        background-color: lightgoldenrodyellow;
+        justify-content: center;
+        align-items: center;
+        display:flex;
+    }
+    h1{
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: bold;
+        font-size:xx-large;
+    }
+    #btn:hover{
+        background-color: blue;
+        color: whitesmoke;
+
+    }
+
+    label{
+        font-weight: bolder;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: large;
+        
+    }
+</style>
+</head>
+<body>
+    <center>
+        <h1>Django_Form Validator</h1>
+        <form action="" method="POST">
+            {% csrf_token %}
+
+            {{ECDFO.as_p}}
+
+            <input type="submit" value="Insert" id="btn">
+        </form>
+    </center>
+</body>
+</html>
